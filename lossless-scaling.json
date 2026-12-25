@@ -1,0 +1,19 @@
+{
+  "name": "Lossless Scaling – Hydra Source",
+  "description": "Fuente personalizada con Lossless Scaling lista para Hydra.",
+  "version": 1,
+  "items": [
+    {
+      "title": "Lossless Scaling",
+      "description": "Herramienta para escalado por IA, FSR, NIS, DLSS-FG y más.",
+      "image": "https://i.imgur.com/0yQFv8M.png",
+      "links": [
+        {
+          "name": "Descargar",
+          "url": "https://github.com/losslessscaling/releases/latest/download/LosslessScaling.zip"
+        }
+      ],
+      "tags": ["software", "scaling", "fps", "ai"]
+    }
+  ]
+}
