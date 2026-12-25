@@ -1,6 +1,6 @@
 {
-  "name": "Lossless Scaling – Hydra Source",
-  "description": "Fuente personalizada con Lossless Scaling lista para Hydra.",
+  "name": "Lossless Scaling",
+  "description": "Fuente Hydra con Lossless Scaling.",
   "version": 1,
   "items": [
     {
@@ -13,7 +13,7 @@
           "url": "https://github.com/losslessscaling/releases/latest/download/LosslessScaling.zip"
         }
       ],
-      "tags": ["software", "scaling", "fps", "ai"]
+      "tags": ["software"]
     }
   ]
 }
